@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Person silhouette with a red "remove" badge. 108dp adaptive-icon canvas, content kept in the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,32a10,10 0 1,0 0.01,0zM28,74c0,-12 9,-19 20,-19s20,7 20,19z" />
+    <path
+        android:fillColor="#FFE53935"
+        android:pathData="M70,62a11,11 0 1,0 0.01,0z" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M66,69L74,77M74,69L66,77" />
+</vector>
